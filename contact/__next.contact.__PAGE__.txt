@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3gl2t55uw98yb.js"
+3:"/_next/static/chunks/21o1wsxntjuie.js"
+4:"/_next/static/chunks/3x-wsp1zs-euw.js"
+5:"/_next/static/chunks/1v12rv397v5ex.js"
+6:I[138,["$2","$3","$4","$5"],"Header"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:I[37457,["$2","$3","$4","$5"],"default"]
+9:"/_next/static/chunks/3cee3jyrtj-es.js"
+a:I[22016,["$2","$3","$4","$5","$9"],""]
+b:I[138,["$2","$3","$4","$5"],"Footer"]
+12:I[13976,["$2","$3","$4","$5","$9"],"Enquiry"]
+13:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3","$4","$5"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3","$4","$5"],"$19"]
+1b:I[27201,["$2","$3","$4","$5"],"IconMark"]
+:HL["/_next/static/chunks/270nvd21k1mjz.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"page-intro","children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"Business enquiries"}],["$","h1",null,{"children":"Let’s understand the challenge."}],["$","p",null,{"className":"lead","children":"Tell us about your organization, current workflows and what you want to improve."}]]}],["$","div",null,{"className":"intro-orb","aria-hidden":"true"}]]}],["$","section",null,{"className":"wrap section contact-grid","children":[["$","$L12",null,{}],["$","aside",null,{"className":"detail-aside","children":[["$","h2",null,{"children":"Get in touch"}],["$","p",null,{"children":"Based in Chennai, India."}],["$","h3",null,{"children":"Email"}],["$","a",null,{"href":"mailto:preciszantech@gmail.com","children":"preciszantech@gmail.com"}],["$","h3",null,{"children":"What happens next?"}],["$","p",null,{"children":"We review your business context and discuss whether an initial discovery conversation is appropriate."}],["$","$La",null,{"href":"/privacy","children":"Privacy notice"}]]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/3cee3jyrtj-es.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$d"}}]]
+e:[["children",{"s":"contact","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/270nvd21k1mjz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3gl2t55uw98yb.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/21o1wsxntjuie.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3x-wsp1zs-euw.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1v12rv397v5ex.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"route-enter","children":["$","$L8",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","section",null,{"className":"page-intro","children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"This page could not be found."}],["$","p",null,{"className":"lead","children":"Return to the homepage or explore our capabilities."}]]}],["$","div",null,{"className":"intro-orb","aria-hidden":"true"}]]}],["$","section",null,{"className":"wrap section actions","children":[["$","$La",null,{"className":"button ","href":"/","children":["Back to home",["$","span",null,{"className":"arrow-mark","aria-hidden":"true"}]]}],["$","$La",null,{"className":"button secondary","href":"/services","children":["Explore services",["$","span",null,{"className":"arrow-mark","aria-hidden":"true"}]]}]]}]],[]]}]}],["$","$Lb",null,{}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact | Precisz"}],["$","meta","1",{"name":"description","content":"Discuss your business requirements with Precisz."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://precisz.in/contact/"}],["$","meta","4",{"property":"og:title","content":"Contact | Precisz"}],["$","meta","5",{"property":"og:description","content":"Discuss your business requirements with Precisz."}],["$","meta","6",{"property":"og:site_name","content":"Precisz Analytics & Technology"}],["$","meta","7",{"property":"og:image","content":"https://precisz.in/precisz-logo.webp"}],["$","meta","8",{"property":"og:image:alt","content":"Precisz logo"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Contact | Precisz"}],["$","meta","12",{"name":"twitter:description","content":"Discuss your business requirements with Precisz."}],["$","meta","13",{"name":"twitter:image","content":"https://precisz.in/precisz-logo.webp"}],["$","meta","14",{"name":"twitter:image:alt","content":"Precisz logo"}],["$","link","15",{"rel":"icon","href":"/precisz-logo.webp"}],["$","$L1b","16",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$d"}},"u":"$@1d","b":"ssPflN52Rh5S7WaNwK6-e"}
+15:null
+d:300
+1d:true
+d:C
+f:"$undefined"
+c:"$undefined"
+1c:"$undefined"
+16:"$undefined"

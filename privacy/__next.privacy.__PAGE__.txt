@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3gl2t55uw98yb.js"
+3:"/_next/static/chunks/21o1wsxntjuie.js"
+4:"/_next/static/chunks/3x-wsp1zs-euw.js"
+5:"/_next/static/chunks/1v12rv397v5ex.js"
+6:I[138,["$2","$3","$4","$5"],"Header"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:I[37457,["$2","$3","$4","$5"],"default"]
+9:I[22016,["$2","$3","$4","$5"],""]
+a:I[138,["$2","$3","$4","$5"],"Footer"]
+11:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3","$4","$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3","$4","$5"],"$17"]
+19:I[27201,["$2","$3","$4","$5"],"IconMark"]
+:HL["/_next/static/chunks/270nvd21k1mjz.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"page-intro","children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"Privacy"}],["$","h1",null,{"children":"Your enquiry information."}],["$","p",null,{"className":"lead","children":"This corporate website provides information about Precisz and a contact enquiry workflow."}]]}],["$","div",null,{"className":"intro-orb","aria-hidden":"true"}]]}],["$","section",null,{"className":"wrap section prose","children":[["$","h2",null,{"children":"Enquiries"}],["$","p",null,{"children":"The form prepares a message locally in your browser. It does not transmit or store your entries on the website server. You choose whether to send the message through your email application. Your email service has its own privacy practices."}],["$","h2",null,{"children":"What to share"}],["$","p",null,{"children":"Share only business contact information and a non-confidential summary of your requirements. Do not share passwords, private customer records, sensitive personal information or proprietary files through this form."}],["$","h2",null,{"children":"Website operation"}],["$","p",null,{"children":"The application does not include marketing trackers or analytics scripts. The selected hosting provider may process ordinary request logs as part of operating the website."}],["$","h2",null,{"children":"Contact"}],["$","p",null,{"children":["For questions about information you have sent to Precisz, contact ",["$","a",null,{"href":"mailto:preciszantech@gmail.com","children":"preciszantech@gmail.com"}],". The separate employee portal has its own access controls and is not connected to this form."]}]]}]],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/270nvd21k1mjz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3gl2t55uw98yb.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/21o1wsxntjuie.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3x-wsp1zs-euw.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1v12rv397v5ex.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"route-enter","children":["$","$L8",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","section",null,{"className":"page-intro","children":[["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"This page could not be found."}],["$","p",null,{"className":"lead","children":"Return to the homepage or explore our capabilities."}]]}],["$","div",null,{"className":"intro-orb","aria-hidden":"true"}]]}],["$","section",null,{"className":"wrap section actions","children":[["$","$L9",null,{"className":"button ","href":"/","children":["Back to home",["$","span",null,{"className":"arrow-mark","aria-hidden":"true"}]]}],["$","$L9",null,{"className":"button secondary","href":"/services","children":["Explore services",["$","span",null,{"className":"arrow-mark","aria-hidden":"true"}]]}]]}]],[]]}]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy notice | Precisz"}],["$","meta","1",{"name":"description","content":"Precisz Analytics & Technology — business-first consulting, AI, engineering, decision intelligence and digital products."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://precisz.in/privacy/"}],["$","meta","4",{"property":"og:title","content":"Privacy notice | Precisz"}],["$","meta","5",{"property":"og:description","content":"Precisz Analytics & Technology — business-first consulting, AI, engineering, decision intelligence and digital products."}],["$","meta","6",{"property":"og:site_name","content":"Precisz Analytics & Technology"}],["$","meta","7",{"property":"og:image","content":"https://precisz.in/precisz-logo.webp"}],["$","meta","8",{"property":"og:image:alt","content":"Precisz logo"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Privacy notice | Precisz"}],["$","meta","12",{"name":"twitter:description","content":"Precisz Analytics & Technology — business-first consulting, AI, engineering, decision intelligence and digital products."}],["$","meta","13",{"name":"twitter:image","content":"https://precisz.in/precisz-logo.webp"}],["$","meta","14",{"name":"twitter:image:alt","content":"Precisz logo"}],["$","link","15",{"rel":"icon","href":"/precisz-logo.webp"}],["$","$L19","16",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"ssPflN52Rh5S7WaNwK6-e"}
+13:null
+c:300
+1b:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"
